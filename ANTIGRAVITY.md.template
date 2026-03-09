@@ -1,0 +1,53 @@
+# Project: [NOME DO PROJETO]
+
+## Overview
+[Breve descrição em 1-2 frases do que este projeto resolve ou constrói]
+
+## Tech Stack
+- **Language**: [ex: TypeScript, Python, Go]
+- **Framework**: [ex: Next.js, Django, Gin]
+- **Database**: [ex: PostgreSQL, MongoDB]
+- **Testing**: [ex: Jest, Pytest, Go test]
+- **Deploy**: [ex: Docker, Vercel, AWS]
+
+## Architecture
+[Estrutura de alto nível do projeto]
+```text
+src/
+├── [modulo A]/    # [responsabilidade]
+├── [modulo B]/    # [responsabilidade]
+└── [modulo C]/    # [responsabilidade]
+```
+
+## Coding Conventions
+- Use [snake_case | camelCase] para variáveis e funções.
+- Use [PascalCase] para tipos/classes/componentes.
+- Prefira [composição sobre herança | funções puras | etc].
+- Ordem de imports: stdlib > bibliotecas externas > módulos internos.
+- Máximo de [X] linhas por função, [Y] linhas por arquivo.
+
+## Testing Rules
+- Todo código novo DEVE ter testes associados.
+- Framework de testes: [jest | rspec | pytest | etc.]
+- Nomenclatura: `describe("[Modulo]") > it("deve [comportamento]")`
+- Mocks apenas para I/O externo (APIs, DB, filesystem).
+- Rode `[comando de teste]` obrigatoriamente através do modo VERIFICATION antes de considerar a tarefa "done".
+
+## Git Conventions
+- Commits preferencialmente em Inglês, no formato: `type(scope): description`
+- Tipos válidos: feat, fix, refactor, test, docs, chore.
+- Branches: `feat/name`, `fix/name`, `refactor/name`.
+- NUNCA suba commits contendo secrets, `.env` ou credenciais expostas.
+
+## Current Focus
+[O que está sendo desenvolvido no momento — atualize conforme o projeto evolui]
+
+## Known Issues
+[Problemas conhecidos que o assistente Antigravity deve manter em mente]
+
+## Do NOT (Regras Estritas)
+- Não crie arquivos de documentação a menos que explicitamente solicitado.
+- Não adicione dependências de terceiros sem antes debater no `implementation_plan.md` e receber "BlockedOnUser = false".
+- Não mude a arquitetura global sem discussão prévia e extensiva.
+- Não ignore testes falhando no pipeline ou terminal local.
+- Não faça over-engineering — foque em resolver o problema explícito de forma atômica e modular.
